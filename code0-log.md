@@ -11,7 +11,7 @@
 - **Task I performed:** Asked Code0 to review my main React component for bugs, unnecessary re-renders and bad practices.
 - **Prompt I gave Code0:** "Review this React component for bugs, unnecessary re-renders and bad practices. Here is the code:" (with App.jsx pasted)
 - **How Code0 helped:** It gave a rewritten version that removed the debounce timer, the stale-response guard, and the reload calls after add/update/delete. It also suggested a cleaner `hasFilters` check and `role="alert"` on the error message.
-- **What I independently verified (and how):** I analysed the suggestions with my mentor and found that removing the reload calls would stop the list updating after add, update or delete, and that removing the `ignore` flag reintroduces a race condition. Its summary also claimed a title-trim fix that does not exist in the code. [ONLY keep the next sentence if you really ran the test: I tested Code0's version in the browser and confirmed that new tasks did not appear until a refresh.]
+- **What I independently verified (and how):** I analysed the suggestions with my mentor and found that removing the reload calls would stop the list updating after add, update or delete, and that removing the `ignore` flag reintroduces a race condition. Its summary also claimed a title-trim fix that does not exist in the code. 
 - **Final outcome:** I rejected the rewrite and kept my version. I adopted two small safe improvements: the `hasFilters` expression and `role="alert"`.
 
 ## Activity 3: Finding missing limitations
